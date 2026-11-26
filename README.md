@@ -16,7 +16,7 @@ I help product teams ship with confidence: I design test strategies, build autom
 | Project | What it shows |
 |---------|---------------|
 | [`ai-qa-lab`](https://github.com/BonomiLuan/ai-qa-lab) | API test automation in Python: exploring the API, writing contract-based scenarios, running them, and generating Markdown reports. Tested against public APIs. |
-| [`project-whatsapp-automation`](https://github.com/BonomiLuan/project-whatsapp-automation) | A TypeScript product built end to end: Playwright scraper, Telegram bot, WhatsApp Cloud API, Express dashboard, Vitest tests. |
+| [`affiliate-deals-bot`](https://github.com/BonomiLuan/affiliate-deals-bot) | The open-source core of a bot I run in production. TypeScript, ports & adapters, official Shopee/Amazon APIs, relevance filtering, fuzzy dedupe and health alerts. 124 tests, ~96% coverage, CI. |
 | [`automated-test-examplo-github-cypress`](https://github.com/BonomiLuan/automated-test-examplo-github-cypress) | Web E2E automation with Cypress. |
 | [`automated-test-examplo-zipcode-robot`](https://github.com/BonomiLuan/automated-test-examplo-zipcode-robot) | Keyword-driven test automation with Robot Framework. |
 
