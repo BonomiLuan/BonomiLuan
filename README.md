@@ -1,45 +1,43 @@
 # Hi, I'm Luan Bonomi 👋
 
-**Senior Quality Engineer** · AI-Augmented QA · Financial Services & Healthcare
+**Senior QA Engineer** · Test Automation · API & E2E Testing · AI-assisted QA
 
-I design quality engineering systems for mission-critical software in regulated environments — the kind where a failure doesn't just break a feature, it disrupts a payment, delays a prescription, or exposes a financial vulnerability.
+I help product teams ship with confidence: I design test strategies, build automation that people actually trust, and turn test results into signals engineering leads can act on.
 
-Currently embedded at **Hospital Israelita Albert Einstein** (via CI&T), building the QA practice from the ground up for healthcare platforms covering physician payments, insurance integrations, and patient-facing applications. Before that, 5+ years scaling test automation and quality governance at one of the largest banks in the Western Hemisphere.
-
----
-
-## 🔧 What I'm building
-
-| Repo | What it is |
-|------|-----------|
-| [`qa-ai-agent-toolkit`](https://github.com/BonomiLuan/qa-ai-agent-toolkit) | AI agents for test automation and quality metrics — Playwright + Python + Azure DevOps |
-| [`ai-qa-lab`](https://github.com/BonomiLuan/ai-qa-lab) | Applied QA: AI-augmented testing methodology demonstrated on real-world APIs |
+- 🏥 **Now:** Senior QA at **CI&T**, allocated to **Hospital Israelita Albert Einstein**. Building the QA practice from scratch for healthcare platforms (physician payments, insurance integrations, patient-facing apps).
+- 🏦 **Before:** 5+ years in test automation and quality governance at a major bank.
+- 🎓 **Mentoring:** co-designed a QA Academy at CI&T that trained **67 engineers** across 2 cohorts.
+- 🌎 **Open to remote roles** with international teams · based in Brazil (UTC-3, good overlap with US & Europe) · fluent in English
 
 ---
 
-## 🎯 Focus areas
+## 🔧 Featured projects
 
-- **Test architecture** for distributed, microservices-based systems in regulated domains
-- **AI-driven QA**: building agents that generate, execute, and report on tests autonomously
-- **Quality governance frameworks** for financial services and healthcare environments
-- **Knowledge transfer**: co-designed a QA Academy that trained 67 engineers across 2 cohorts at CI&T
+| Project | What it shows |
+|---------|---------------|
+| [`ai-qa-lab`](https://github.com/BonomiLuan/ai-qa-lab) | API test automation in Python: exploring the API, writing contract-based scenarios, running them, and generating Markdown reports. Tested against public APIs. |
+| [`project-whatsapp-automation`](https://github.com/BonomiLuan/project-whatsapp-automation) | A TypeScript product built end to end: Playwright scraper, Telegram bot, WhatsApp Cloud API, Express dashboard, Vitest tests. |
+| [`automated-test-examplo-github-cypress`](https://github.com/BonomiLuan/automated-test-examplo-github-cypress) | Web E2E automation with Cypress. |
+| [`automated-test-examplo-zipcode-robot`](https://github.com/BonomiLuan/automated-test-examplo-zipcode-robot) | Keyword-driven test automation with Robot Framework. |
 
 ---
 
 ## 🛠️ Tech stack
 
-**Languages:** Python · Java · TypeScript · JavaScript
+**Languages:** Python · TypeScript · JavaScript · Java
 
-**Test Frameworks:** Playwright · Robot Framework · Selenium · Cypress · JMeter · Vitest · Cucumber/BDD
+**Testing:** Playwright · Cypress · Selenium · Robot Framework · pytest · Vitest · JMeter · Cucumber/BDD
 
-**AI & Automation:** Playwright AI agents · Azure DevOps metrics automation · AI-powered quality dashboards
+**AI in QA:** LLM-assisted test design · Playwright AI agents · AI-powered quality dashboards
 
-**Cloud & DevOps:** AWS (SQS · SNS · Lambda · EC2 · CloudWatch) · Azure DevOps · Datadog · CI/CD pipelines
+**Cloud & CI/CD:** AWS (SQS · SNS · Lambda · EC2 · CloudWatch) · Azure DevOps · GitHub Actions · Datadog · Docker
 
-**Domains:** Financial services · Healthcare · Cross-border payments · API testing · Microservices
+**Practices:** Test strategy · API & contract testing · Microservices · Quality metrics & KPIs · Shift-left
 
 ---
 
-## 📬 Connect
+## 📬 Let's talk
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-luanbonomi-0077B5?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/luanbonomi)
+
+Open to **remote Senior QA / SDET / Quality Engineer** roles. Feel free to reach out on LinkedIn.
